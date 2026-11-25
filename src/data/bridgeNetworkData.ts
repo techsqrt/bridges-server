@@ -3096,4 +3096,17 @@ export default [
     chains: ["Anubis", "Ethereum", "Polygon", "BSC"],
     chainMapping: { anubis: "anubi" },
   },
+  {
+    id: 122,
+    displayName: "SkyLink",
+    bridgeDbName: "skylink",
+    slug: "skylink",
+    iconLink: "protocols:sky-money",
+    largeTxThreshold: 10000,
+    url: "https://app.sky.money/convert?tab=bridge&utm_source=defillama",
+    chains: ["Ethereum", "Base", "Arbitrum", "Optimism", "Unichain", "Avalanche"],
+    chainMapping: {
+      avalanche: "avax",
+    },
+  },
 ] as BridgeNetwork[];

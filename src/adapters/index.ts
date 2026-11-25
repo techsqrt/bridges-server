@@ -117,6 +117,7 @@ import liskBridge from "./lisk-bridge";
 import unichainBridge from "./unichain-bridge";
 import soneiumBridge from "./soneium-bridge";
 import anubisBridge from "./anubis-bridge";
+import skylink from "./skylink";
 
 export default {
   polygon,
@@ -237,6 +238,7 @@ export default {
   "unichain-bridge": unichainBridge,
   "soneium-bridge": soneiumBridge,
   "anubis-bridge": anubisBridge,
+  skylink,
 } as {
   [bridge: string]: BridgeAdapter | AsyncBridgeAdapter;
 };

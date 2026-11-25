@@ -35,6 +35,7 @@ export const transformTokens = {
     "0x1c272232df0bb6225da87f4decd9d37c32f63eea": "avax:0xd24c2ad096400b6fbcd2ad8b24e7acbc21a1da64",
     "0x8736f92646b2542b3e5f3c63590ca7fe313e283b": "avax:0x5c49b268c9841aff1cc3b0a418ff5c3442ee3f3b",
     "0xeae5c2f6b25933deb62f754f239111413a0a25ef": "avax:0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+    "0xb94d9613c7aab11e548a327154cc80eca911b5c1": "ethereum:0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
   },
   polygon: {
     "0x1205f31718499dbf1fca446663b532ef87481fe1": "polygon:0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
@@ -64,6 +65,10 @@ export const transformTokens = {
     "0x2f8bc9081c7fcfec25b9f41a50d97eaa592058ae": "optimism:0x8c6f28f2f1a3c87f0f938b96d27520d9751ec8d9",
     "0x3533f5e279bdbf550272a199a223da798d9eff78": "optimism:0xc40f949f8a4e094d1b49a23ea9241d289b7b2819",
     "0x5421fa1a48f9ff81e4580557e86c7c0d24c18036": "optimism:0xdfa46478f9e5ea86d57387849598dbfb2e964b02",
+    "0x4f13a96ec5c4cf34e442b46bbd98a0791f20edc3": "ethereum:0xdc035d45d973e3ec169d2276ddab16f1e407384f",
+  },
+  unichain: {
+    "0x7e10036acc4b56d4dfca3b77810356ce52313f9c": "ethereum:0xdc035d45d973e3ec169d2276ddab16f1e407384f",
   },
   fantom: {
     "0x12edea9cd262006cc3c4e77c90d2cd2dd4b1eb97": "fantom:0x04068da6c83afcfa0e13ba15a6696662335d5b75",
